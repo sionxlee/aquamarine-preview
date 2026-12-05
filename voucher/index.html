@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>E-Gift Voucher Preview | Aquamarine</title>
+  <link rel="stylesheet" href="./voucher.css">
+  <script src="./qrcode.js" defer></script>
+  <script src="./voucher-art.js" defer></script>
+  <script src="./preview.js" defer></script>
+</head>
+<body>
+  <main class="gift">
+    <a class="gift-home" href="../">Aquamarine home</a>
+    <p class="gift-status">Design preview · Sample only, not valid for redemption</p>
+    <section class="gift-card" aria-labelledby="gift-title">
+      <h1 class="visually-hidden" id="gift-title">A Gift of Relaxation</h1>
+      <p class="visually-hidden">Head Spa Experience. This sample voucher has no cash value.</p>
+      <canvas id="voucher-art" width="1440" height="1800" aria-hidden="true"></canvas>
+      <div class="gift-actions">
+        <a class="button secondary" id="gift-download" download="Aquamarine-Sample-Gift.png" hidden>Download sample PNG</a>
+      </div>
+      <noscript><p>Enable JavaScript to view the sample artwork.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>
